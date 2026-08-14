@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "id": "cinema_max_movies_series",
+    "url": "https://appgallery.huawei.com/app/C116767699",
+    "attempts": 3,
+    "message": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://appgallery.huawei.com/app/C116767699\", waiting until \"domcontentloaded\"\n",
+    "timestamp": "2026-08-14T17:33:43.710736+00:00"
+  },
+  {
+    "id": "excel_manager",
+    "url": "https://appgallery.huawei.com/app/C115658625",
+    "attempts": 3,
+    "message": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://appgallery.huawei.com/app/C115658625\", waiting until \"domcontentloaded\"\n",
+    "timestamp": "2026-08-14T17:33:45.002757+00:00"
+  },
+  {
+    "id": "iqr_codereader_maker",
+    "url": "https://appgallery.huawei.com/app/C116443227",
+    "attempts": 3,
+    "message": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://appgallery.huawei.com/app/C116443227\", waiting until \"domcontentloaded\"\n",
+    "timestamp": "2026-08-14T17:33:44.458743+00:00"
+  },
+  {
+    "id": "anime_wonderland_4k_wallpapers",
+    "url": "https://appgallery.huawei.com/app/C113942589",
+    "attempts": 3,
+    "message": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://appgallery.huawei.com/app/C113942589\", waiting until \"domcontentloaded\"\n",
+    "timestamp": "2026-08-14T17:34:21.938356+00:00"
+  },
+  {
+    "id": "like_nastya_arabic",
+    "url": "https://appgallery.huawei.com/app/C115786691",
+    "attempts": 3,
+    "message": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\nnavigating to \"https://appgallery.huawei.com/app/C115786691\", waiting until \"domcontentloaded\"\n",
+    "timestamp": "2026-08-14T17:36:08.895959+00:00"
+  }
+]
